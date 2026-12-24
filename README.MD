@@ -18,7 +18,7 @@ Personal Finance Manager is a software application designed to help users manage
 No.| Full Name| Student ID| Role
 1| Rihana Adem| 0550/17| Repository Owner
 2| Abdurehman Endris| 0735/17| Member
-3| Yeweynshet Kindu| 0679/17| Member
+3| Yewoynshet Kindu| 0679/17| Member
 4| Nejat Hussen| 0512/17| Member
 5| Kidist Yimam| 1545/17| Member
 6| Bilal Alemu| 0513/17| BilalAlemu88-tech |Member
